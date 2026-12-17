@@ -30,7 +30,7 @@ layout: default
   </header>
 
   {% if page.cover_image %}
-    <img class="project__cover" src="{{ page.cover_image | relative_url }}" alt="{{ page.title }} cover image">
+    <img class="project__cover{% if page.cover_image_portrait %} project__cover--portrait{% endif %}" src="{{ page.cover_image | relative_url }}" alt="{% if page.cover_image_alt %}{{ page.cover_image_alt | escape }}{% else %}{{ page.title | escape }} cover image{% endif %}">
   {% endif %}
 
   {% if page.gallery %}
