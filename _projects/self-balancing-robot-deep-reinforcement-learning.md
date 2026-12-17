@@ -4,10 +4,11 @@ date: 2026-12-17
 category: Personal Projects
 summary: "Building a self-balancing robot for under S$20, training a SAC policy in MuJoCo, and deploying deep reinforcement learning on an ESP32 at 100 Hz."
 description: "Building a self-balancing robot for under S$20, training a SAC policy in MuJoCo, and deploying deep reinforcement learning on an ESP32 at 100 Hz."
-cover_image: /assets/images/projects/self-balancing-robot/p09-robot-and-simulation.webp
+cover_image: /assets/images/projects/self-balancing-robot/p09-robot-and-simulation-cover.webp
 cover_image_alt: "Physical pink ESP32 self-balancing robot held in front of a laptop displaying its MuJoCo simulation model"
-cover_image_portrait: true
 social_image_alt: "Physical pink ESP32 self-balancing robot held in front of a laptop displaying its MuJoCo simulation model"
+linkedin_video_embed_url: "https://www.linkedin.com/embed/feed/update/urn:li:activity:7536000544444739584?compact=true"
+linkedin_video_url: "https://www.linkedin.com/posts/kaitkj_robotics-reinforcementlearning-mujoco-activity-7536000544444739584-OvE7"
 tags: [Mechanical Design, Robotics, Reinforcement Learning, AI, ESP32]
 permalink: /projects/self-balancing-robot-deep-reinforcement-learning/
 ---
@@ -474,3 +475,43 @@ The project is far from a perfect demonstration of reinforcement learning. The P
 But I set out to build a self-balancing robot under S$20, train a deep RL agent in simulation and deploy the learned policy onto an ESP32. That part worked.
 
 And perhaps the most interesting part is that the same workflow can be applied to much more than a two-wheeled robot. With the right simulation, observations, reward function and hardware, there is plenty more to experiment with.
+
+## References
+
+<div class="project-references" markdown="1">
+
+Baptista, J. (2024) ‘Actor-Critic Methods: SAC and PPO’, *Joel’s PhD Blog*, 24 January. Available at: [https://joel-baptista.github.io/phd-weekly-report/posts/ac/](https://joel-baptista.github.io/phd-weekly-report/posts/ac/) (Accessed: 17 December 2026).
+
+Basari, A.A. and Zairi, A.S.N. (2026) ‘A Project-Based Design of a Two-Wheeled Self-Balancing Robot Using PID Controller’, *International Journal of Research and Innovation in Social Science*, 10(5), pp. 4617–4623. doi: 10.47772/IJRISS.2026.100500314. Available at: [https://rsisinternational.org/journals/ijriss/view/a-project-based-design-of-a-two-wheeled-self-balancing-robot-using-pid-controller](https://rsisinternational.org/journals/ijriss/view/a-project-based-design-of-a-two-wheeled-self-balancing-robot-using-pid-controller) (Accessed: 17 December 2026).
+
+BenkhiraAhmedBaderEddine1 (n.d.) *Two-wheeled self-balanced robot built with Arduino* [GitHub repository]. Available at: [https://github.com/BenkhiraAhmedBaderEddine1/A-two-wheeled-self-balancing-robot-with-an-Arduino](https://github.com/BenkhiraAhmedBaderEddine1/A-two-wheeled-self-balancing-robot-with-an-Arduino) (Accessed: 17 December 2026).
+
+Control Tutorials for MATLAB and Simulink (n.d.) *Inverted Pendulum: PID Controller Design*. University of Michigan. Available at: [https://ctms.engin.umich.edu/CTMS/index.php?example=InvertedPendulum&section=ControlPID](https://ctms.engin.umich.edu/CTMS/index.php?example=InvertedPendulum&section=ControlPID) (Accessed: 17 December 2026).
+
+Drift Team (2026a) ‘MuJoCo: The Physics Engine Robotics Research Quietly Runs On’, *Drift*, 23 June. Available at: [https://www.godrift.ai/blogs/what-is-mujoco](https://www.godrift.ai/blogs/what-is-mujoco) (Accessed: 17 December 2026).
+
+Drift Team (2026b) ‘PID vs. MPC vs. Reinforcement Learning: How Robots Control Movement’, *Drift*, 13 October. Available at: [https://www.godrift.ai/blogs/pid-vs-mpc-vs-reinforcement-learning](https://www.godrift.ai/blogs/pid-vs-mpc-vs-reinforcement-learning) (Accessed: 17 December 2026).
+
+GeeksforGeeks (n.d.) *Soft Actor-Critic Reinforcement Learning algorithm*. Updated 26 June 2025. Available at: [https://www.geeksforgeeks.org/deep-learning/soft-actor-critic-reinforcement-learning-algorithm/](https://www.geeksforgeeks.org/deep-learning/soft-actor-critic-reinforcement-learning-algorithm/) (Accessed: 17 December 2026).
+
+Guizzo, E. (2018) ‘Types of Robots’, *ROBOTS: Your Guide to the World of Robotics*. IEEE, 1 August. Updated 23 May 2023. Available at: [https://robotsguide.com/learn/types-of-robots](https://robotsguide.com/learn/types-of-robots) (Accessed: 17 December 2026).
+
+Hymel, S. (2023) ‘How to Tune a PID Controller’, *Maker.io – Powered by DigiKey*, 18 September. Available at: [https://www.digikey.nl/en/maker/projects/how-to-tune-a-pid-controller/9ee9a111aef049af9f84f785779989ec](https://www.digikey.nl/en/maker/projects/how-to-tune-a-pid-controller/9ee9a111aef049af9f84f785779989ec) (Accessed: 17 December 2026).
+
+Hymel, S. (n.d.) *Workshop: Reinforcement Learning for Robotics* [GitHub repository]. Available at: [https://github.com/ShawnHymel/workshop-reinforcement-learning-for-robotics](https://github.com/ShawnHymel/workshop-reinforcement-learning-for-robotics) (Accessed: 17 December 2026).
+
+Inventec AI Center (2026) *Inventec to Showcase Next-Generation AI Infrastructure and Intelligent Solutions at COMPUTEX 2025*, 28 May. Available at: [https://ai.inventec.com/en/inventec-brings-ai-factory-to-life-at-computex-2026/](https://ai.inventec.com/en/inventec-brings-ai-factory-to-life-at-computex-2026/) (Accessed: 17 December 2026).
+
+Inventec Corporation (2025) *Inventec to Showcase Next-Generation AI Infrastructure and Intelligent Solutions at COMPUTEX 2025*. Inventec AI Center, 23 May. Available at: [https://ai.inventec.com/en/news/inventec-to-showcase-next-generation-ai-infrastructure-and-intelligent-solutions-at-computex-2025/](https://ai.inventec.com/en/news/inventec-to-showcase-next-generation-ai-infrastructure-and-intelligent-solutions-at-computex-2025/) (Accessed: 17 December 2026).
+
+Inventec Corporation (2026) *Inventec Showcases Next-Generation AI Infrastructure and Robotics Innovation at NVIDIA GTC 2026*, 10 March. Available at: [https://ebg.inventec.com/en/news/Press%20Release/2026/117](https://ebg.inventec.com/en/news/Press%20Release/2026/117) (Accessed: 17 December 2026).
+
+Llamas, L. (n.d.) *PID Controller Simulator*. Luis Llamas. Available at: [https://www.luisllamas.es/en/pid-controller-simulator/](https://www.luisllamas.es/en/pid-controller-simulator/) (Accessed: 17 December 2026).
+
+Lum, C. (2023) *Introduction to PID Control* [Video]. YouTube, 1 May. Available at: [https://www.youtube.com/watch?v=_VzHpLjKeZ8](https://www.youtube.com/watch?v=_VzHpLjKeZ8) (Accessed: 17 December 2026).
+
+OpenAI (n.d.) *Part 2: Kinds of RL Algorithms*. Spinning Up in Deep RL. Available at: [https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html) (Accessed: 17 December 2026).
+
+Shao, W. (2026) ‘Exclusive: OpenAI disbands its stand-alone robotics team as its general models start running robots’, *Fortune*, 13 November. Available at: [https://fortune.com/2026/11/13/openai-robotics-team-disbanded/](https://fortune.com/2026/11/13/openai-robotics-team-disbanded/) (Accessed: 17 December 2026).
+
+</div>

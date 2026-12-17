@@ -558,6 +558,37 @@ main h1, main h2, main h3,
   scroll-margin-top: 7rem;
 }
 
+.project__linkedin-video {
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.linkedin-video-embed {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border: 0;
+}
+
+.project__video-link {
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.project-references {
+  font-size: 0.9rem;
+}
+
+.project-references p {
+  padding-left: 1.5rem;
+  text-indent: -1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.project-references a {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 640px) {
   .project-figure-grid {
     grid-template-columns: 1fr;

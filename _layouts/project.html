@@ -33,6 +33,20 @@ layout: default
     <img class="project__cover{% if page.cover_image_portrait %} project__cover--portrait{% endif %}" src="{{ page.cover_image | relative_url }}" alt="{% if page.cover_image_alt %}{{ page.cover_image_alt | escape }}{% else %}{{ page.title | escape }} cover image{% endif %}">
   {% endif %}
 
+  {% if page.linkedin_video_embed_url %}
+    <div class="project__linkedin-video">
+      <iframe
+        class="linkedin-video-embed"
+        src="{{ page.linkedin_video_embed_url | escape }}"
+        title="{{ page.title | escape }} — robot demonstration on LinkedIn"
+        loading="lazy"
+        allow="autoplay; fullscreen; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <p class="project__video-link"><a href="{{ page.linkedin_video_url | escape }}" target="_blank" rel="noopener">Watch the robot demonstration on LinkedIn</a></p>
+    </div>
+  {% endif %}
+
   {% if page.gallery %}
     <div class="project__gallery">
       {% for img in page.gallery %}
