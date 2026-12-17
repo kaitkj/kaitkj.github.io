@@ -6,7 +6,7 @@ layout: default
   <header class="article__header">
     <h1>{{ page.title }}</h1>
     <p class="article__meta">
-      {{ page.date | date: "%B %-d, %Y" }}
+      <a href="{{ '/about/' | relative_url }}">{{ site.author | escape }}</a> · {{ page.date | date: "%B %-d, %Y" }}
       {% if page.tags %}
         · {% for tag in page.tags %}<span class="article__tag">{{ tag }}</span>{% endfor %}
       {% endif %}

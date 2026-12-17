@@ -2,6 +2,15 @@
 title: "Hardware Products with Kyler"
 description: "Building purposeful hardware products at the intersection of engineering, design, manufacturing and business."
 author: "Kai Jie Tan (Kyler)"
+author_alternate_name: "Kyler"
+author_job_title: "Technical Project Manager"
+author_description: "Kai Jie Tan (Kyler) works in hardware product development, industrial and mechanical design, and cross-functional project leadership."
+author_image: "/assets/images/main_kyler.jpg"
+author_profiles:
+  - "https://github.com/kaitkj"
+  - "https://www.linkedin.com/in/kaitkj/"
+social_image: "/assets/images/main_kyler.jpg"
+google_site_verification: "kW0l91C3mP2ujVFJRatApzZtvK5AONj5xAqvqLx9FhA"
 github: kaitkj
 email: kai.tkj@outlook.sg
 linkedin: "https://www.linkedin.com/in/kaitkj/"
@@ -33,6 +42,10 @@ defaults:
       type: "articles"
     values:
       layout: "article"
+  - scope:
+      path: "googlec794ab8fc525129e.html"
+    values:
+      sitemap: false
 
 # Excludes from the build (keep repo tidy, doesn't affect live site)
 exclude:
