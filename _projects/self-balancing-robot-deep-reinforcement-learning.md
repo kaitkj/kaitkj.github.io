@@ -500,12 +500,6 @@ Hymel, S. (2023) ‘How to Tune a PID Controller’, *Maker.io – Powered by Di
 
 Hymel, S. (n.d.) *Workshop: Reinforcement Learning for Robotics* [GitHub repository]. Available at: [https://github.com/ShawnHymel/workshop-reinforcement-learning-for-robotics](https://github.com/ShawnHymel/workshop-reinforcement-learning-for-robotics) (Accessed: 17 December 2026).
 
-Inventec AI Center (2026) *Inventec to Showcase Next-Generation AI Infrastructure and Intelligent Solutions at COMPUTEX 2025*, 28 May. Available at: [https://ai.inventec.com/en/inventec-brings-ai-factory-to-life-at-computex-2026/](https://ai.inventec.com/en/inventec-brings-ai-factory-to-life-at-computex-2026/) (Accessed: 17 December 2026).
-
-Inventec Corporation (2025) *Inventec to Showcase Next-Generation AI Infrastructure and Intelligent Solutions at COMPUTEX 2025*. Inventec AI Center, 23 May. Available at: [https://ai.inventec.com/en/news/inventec-to-showcase-next-generation-ai-infrastructure-and-intelligent-solutions-at-computex-2025/](https://ai.inventec.com/en/news/inventec-to-showcase-next-generation-ai-infrastructure-and-intelligent-solutions-at-computex-2025/) (Accessed: 17 December 2026).
-
-Inventec Corporation (2026) *Inventec Showcases Next-Generation AI Infrastructure and Robotics Innovation at NVIDIA GTC 2026*, 10 March. Available at: [https://ebg.inventec.com/en/news/Press%20Release/2026/117](https://ebg.inventec.com/en/news/Press%20Release/2026/117) (Accessed: 17 December 2026).
-
 Llamas, L. (n.d.) *PID Controller Simulator*. Luis Llamas. Available at: [https://www.luisllamas.es/en/pid-controller-simulator/](https://www.luisllamas.es/en/pid-controller-simulator/) (Accessed: 17 December 2026).
 
 Lum, C. (2023) *Introduction to PID Control* [Video]. YouTube, 1 May. Available at: [https://www.youtube.com/watch?v=_VzHpLjKeZ8](https://www.youtube.com/watch?v=_VzHpLjKeZ8) (Accessed: 17 December 2026).
